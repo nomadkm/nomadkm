@@ -9,8 +9,8 @@
 | Depolama 1 | MLD M300 NVMe SSD (500 GB) |
 | Depolama 2 | SanDisk SSD PLUS 480GB (480 GB) |
 | Monitör | ASUS VG249Q3A |
-| Klavye | Gaming Keyboard |
-| Fare | 2.4G 8K HS Receiver |
+| Klavye | Redragon K617 Fizz |
+| Fare | Aula SC680 |
 | Ses 1 | fifine Microphone |
 | Ses 2 | USB-C to 3.5mm Headphone Jack Adapter |
 <!-- sistem:bitir -->
